@@ -1,0 +1,255 @@
+*{
+    margin:0;
+    font-family:Arial;
+    border:border-box;/**This is used to include the padding and border in the element's total width and height, rather than adding them on top of the specified width and height. 
+    This makes it easier to manage the layout and ensures that elements do not exceed their intended size. By using border-box, you can set the width and height of an element, and any padding or border will be included within those dimensions, rather than increasing the overall size of the element. 
+    This can help prevent layout issues and make it easier to create responsive designs. */  
+}
+.navbar{
+    height:70px;
+    background-color:#0f1111;
+    color:white;
+    display: flex;/*This is used to create a flexible container that can adjust its layout based on the available space. It allows you to easily align and distribute the child elements within the container. In this case, it is used to create a navigation bar that can adapt to different screen sizes and ensure that the logo and other elements are properly aligned.*/
+    align-items: center; /*This is used to vertically align the child elements within the flex container. In this case, it is used to ensure that the logo and other elements in the navigation bar are centered vertically, which can help to create a more visually appealing and balanced layout. By using align-items: center, you can ensure that all the elements in the navigation bar are properly aligned and look cohesive, regardless of their size or content. */
+    justify-content: space-evenly; /*This is used to distribute the child elements within the flex container with equal spacing between them. In this case, it is used to ensure that the logo and other elements in the navigation bar are evenly spaced, which can help to create a more visually appealing and balanced layout. By using justify-content: space-evenly, you can ensure that all the elements in the navigation bar are properly spaced and look cohesive, regardless of their size or content. */    
+}
+.nav-logo{
+    width:100px;
+    height:50px;
+
+
+}
+.logo{
+    background-image: url(amazonlogo.jpg);
+    background-size: cover;
+    height: 50px;
+    width: 100px;
+
+}
+.border:hover{
+    /*above is used to change the appearance of an element when the user hovers over it with their mouse. In this case, it is used to add a border around the element when the user hovers over it, which can help to highlight the element and make it more visually appealing. The border is set to 1 pixel solid white, which creates a thin white border around the element when it is hovered over. This can be a useful way to provide visual feedback to users and make your website more interactive.*/
+    border:1px solid white;
+}
+/*box2 deliver text*/
+.add-color{
+    color:#cccccc;
+    font-size: 0.75rem;
+    margin-left: 20px;
+}
+.add-tcolor{
+  font-size: 1rem;
+  margin-left: 3px;
+}
+.add-icon{
+    display: flex; /*This is used to create a flexible container that can adjust its layout based on the available space. It allows you to easily align and distribute the child elements within the container. In this case, it is used to create a container for the icons in the navigation bar, which can adapt to different screen sizes and ensure that the icons are properly aligned.*/
+    align-items: center;   
+}
+
+/*box3-search bar */
+.nav-search{
+display:flex;
+background-color: pink;
+width:650px;
+height:40px;
+border-radius: 4px;
+justify-content: space-evenly;
+
+}
+.search-select{
+    background-color: #f3f3f3;
+    width:50px;
+    text-align: center;
+    border-top-left-radius: 4px;
+    border-bottom-left-radius: 4px;
+    border:none;
+}
+.search-input{
+    width:100%;
+    font-size: 1rem;
+    border:none;
+}
+.search-icon{
+    width:45px;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.2em;
+    background-color: #febd68;
+    border-top-right-radius: 4px;
+    border-bottom-right-radius: 4px;
+    color:black;
+}
+.nav-search:hover{
+    border: 2px solid orange;
+}
+/*box4-sign in*/
+span{
+    font-size: 0.7rem;
+}
+.nav-second{
+    font-size: 0.85rem;
+    font-weight: 700;
+}
+/* 
+box6-cart */
+.nav-cart i/*This is used to select the <i> element within the .nav-cart class and apply specific styles to it.
+ In this case, it is used to set the font size of the cart icon to 1.5em, which can help to make it more visually prominent and easier for users to identify. By using .nav-cart i, you can target the cart icon specifically and ensure that it stands out within the navigation bar, making it easier for users to find and interact with it. */   
+{
+  font-size: 30px;
+}
+.nav-cart{
+    font-size: 0.85rem;
+    font-weight:700;
+}
+
+/* panel */
+.panel{
+    height:40px;
+    background-color: #222f3d;
+    display:flex;
+    align-items: center;
+    color:white;
+    align-items: center;;
+    justify-content: space-evenly;
+}
+.panel-op p{
+    display:inline;
+    margin-left: 35px;
+
+}
+.panel-op{
+    width:65%;
+    font-size: 0.85rem;
+
+}
+.panel-deals{
+    font-size:0.9rem;
+    font-weight: 700;
+}
+
+/* box7 mainbgsection*/
+.main-bg{
+    background-image: url(background.jpg);
+    background-size: cover;
+    height: 400px;
+    display: flex;
+    justify-content: center;/*This is used to horizontally align the child elements within the flex container. 
+    In this case, it is used to ensure that the content in the main background section is centered horizontally, which can help to create a more visually appealing and balanced layout. By using justify-content: center, you can ensure that the content in the main background section is properly aligned and looks cohesive, regardless of its size or content. */
+    align-items: flex-end;/*This is used to vertically align the child elements within the flex container. In this case, it is used to ensure that the content in the main background section is aligned to the bottom of the container, which can help to create a more visually appealing and balanced layout. By using align-items: flex-end, you can ensure that the content in the main background section is properly aligned and looks cohesive, regardless of its size or content. */
+}
+
+.main-msg{
+    background-color: white;
+    color: black;
+    height:40px;
+    display:flex;
+    align-items: center;/*This is used to vertically align the child elements within the flex container. In this case, it is used to ensure that the text message in the main section is centered vertically, which can help to create a more visually appealing and balanced layout. By using align-items: center, you can ensure that the text message in the main section is properly aligned and looks cohesive, regardless of its size or content. */
+    justify-content: center;/*This is used to horizontally align the child elements within the flex container. In this case, it is used to ensure that the text message in the main section is centered horizontally, which can help to create a more visually appealing and balanced layout. By using justify-content: center, you can ensure that the text message in the main section is properly aligned and looks cohesive, regardless of its size or content. */
+    font-size: 0.85rem;
+    /* bottom:25px;
+    position: relative; */
+    width:80%;
+    margin-bottom: 25px;
+}
+.main-msg a{
+    color:#007185;
+   
+}
+/* shop section */
+.shop-section{
+    display: flex;
+    justify-content: space-evenly;
+    background-color: #e6a54f;
+    flex-wrap: wrap; /*This is used to allow the child elements within the flex container to wrap onto multiple lines if necessary. In this case, it is used to ensure that the boxes in the shop section can wrap onto multiple lines if there are too many boxes to fit on a single line, which can help to create a more visually appealing and balanced layout. By using flex-wrap: wrap, you can ensure that the boxes in the shop section are properly aligned and look cohesive, regardless of their size or content. */ 
+    
+}
+.box{
+    /* border: 2px solid black; */
+    height:400px;
+    width:23%;
+    background-color: white ;
+    padding:20px 0px 15px;
+    margin-top: 10px;
+    /* align-items: center; */
+
+}
+.box-image{
+    height:300px;
+    background-size: cover;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+}
+.box-content{
+    margin-left: 1rem;
+    margin-right: 1rem;
+
+}
+.box-content{
+     color:#007185;
+     align-content: center;;
+}
+
+/* footer */
+
+.footer{
+    margin: 15px;
+}
+.footer-panel{
+    background-color: #37475a;
+    color:white;
+    height:50px;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 0.85rem;
+}
+.footer-panel2{/*parent div of footer panel*/
+    background-color: #222f3d;
+    color:white;
+    height:300px;
+    display:flex;
+    justify-content: space-evenly;
+}
+ul {
+    margin-top:20px;
+}
+ul a{
+    display: block;
+    font-size: 0.85rem;
+    margin-top: 10px;
+    color:#dddddd;
+}
+.foot-panel3{
+    background-color: #222f3d;
+    color:white;
+    border-top:0.5px solid white;
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.logo{
+    background-image: url(amazonlogo.jpg);
+    background-size: cover;
+    height: 50px;
+    width: 100px;
+}
+
+.foot-panel4{
+    background-color: #0f1111;
+    color:white;
+    height: 80px;
+    text-align: center;/*This is used to horizontally align the text within the container. In this case, it is used to ensure that the text in the footer panel is centered horizontally, which can help to create a more visually appealing and balanced layout. By using text-align: center, you can ensure that the text in the footer panel is properly aligned and looks cohesive, regardless of its size or content. */
+    font-size: 0.7rem;
+    /* align-items: center;
+    justify-content: center; */
+} 
+.pages{
+     padding-top: 5px;/*This is used to add space between the top of the container and the content within it. In this case, it is used to create some space between the top of the footer panel and the text within it, which can help to improve readability and create a more visually appealing layout. By using padding-top: 5px, you can ensure that there is enough space between the top of the footer panel and the text, making it easier for users to read and interact with the content. */
+    
+}
+.copyright{
+    padding-top: 5px;
+   
+    
+}
